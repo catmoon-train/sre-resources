@@ -125,7 +125,7 @@
   "music.halloween_music": {
     "sounds":  [
       {
-        "name": "noellesroles:sounds/halloween_music",
+        "name": "noellesroles:halloween_music",
         "stream": false
       }
     ]
