@@ -428,6 +428,15 @@
     ],
     "subtitle": "subtitles.noellesroles.a_meng"
   },
+  "noellesroles.fate": {
+    "sounds": [
+      {
+        "name": "noellesroles:fate",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.noellesroles.fate"
+  },
   "noellesroles.dasiy_bell": {
     "sounds": [
       {
