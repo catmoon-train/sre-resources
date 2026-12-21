@@ -702,5 +702,65 @@
     "sounds": [
       "noellesroles:vehicle/pump"
     ]
+  },
+  "vehicle.rotor": {
+    "sounds": [
+      "noellesroles:vehicle/rotor"
+    ]
+  },
+  "vehicle.diesel": {
+    "sounds": [
+      "noellesroles:vehicle/diesel"
+    ]
+  },
+  "vehicle.kart": {
+    "sounds": [
+      "noellesroles:vehicle/kart"
+    ]
+  },
+  "vehicle.gravel": {
+    "sounds": [
+      "noellesroles:vehicle/gravel"
+    ]
+  },
+  "vehicle.rotor_start": {
+    "sounds": [
+      "noellesroles:vehicle/rotor_start"
+    ]
+  },
+  "vehicle.air_brake": {
+    "sounds": [
+      "noellesroles:vehicle/air_brake"
+    ]
+  },
+  "vehicle.truck_horn": {
+    "sounds": [
+      "noellesroles:vehicle/truck_horn"
+    ]
+  },
+  "vehicle.boost": {
+    "sounds": [
+      "noellesroles:vehicle/boost"
+    ]
+  },
+  "vehicle.jump": {
+    "sounds": [
+      "noellesroles:vehicle/jump"
+    ]
+  },
+  "vehicle.land": {
+    "sounds": [
+      "noellesroles:vehicle/land"
+    ]
+  },
+  "vehicle.puncture": {
+    "sounds": [
+      "noellesroles:vehicle/puncture"
+    ]
+  },
+  "vehicle.indicator": {
+    "sounds": [
+      "noellesroles:vehicle/indicator"
+    ]
   }
 }
