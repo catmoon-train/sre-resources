@@ -762,5 +762,80 @@
     "sounds": [
       "noellesroles:vehicle/indicator"
     ]
+  },
+  "vehicle.patrol_engine": {
+    "sounds": [
+      "noellesroles:vehicle/patrol_engine"
+    ]
+  },
+  "vehicle.jeep_engine": {
+    "sounds": [
+      "noellesroles:vehicle/jeep_engine"
+    ]
+  },
+  "vehicle.van_engine": {
+    "sounds": [
+      "noellesroles:vehicle/van_engine"
+    ]
+  },
+  "vehicle.bus_engine": {
+    "sounds": [
+      "noellesroles:vehicle/bus_engine"
+    ]
+  },
+  "vehicle.tank_engine": {
+    "sounds": [
+      "noellesroles:vehicle/tank_engine"
+    ]
+  },
+  "vehicle.aether_engine": {
+    "sounds": [
+      "noellesroles:vehicle/aether_engine"
+    ]
+  },
+  "vehicle.bastion_engine": {
+    "sounds": [
+      "noellesroles:vehicle/bastion_engine"
+    ]
+  },
+  "vehicle.gunship_engine": {
+    "sounds": [
+      "noellesroles:vehicle/gunship_engine"
+    ]
+  },
+  "vehicle.boat_engine": {
+    "sounds": [
+      "noellesroles:vehicle/boat_engine"
+    ]
+  },
+  "vehicle.motorcycle_engine": {
+    "sounds": [
+      "noellesroles:vehicle/motorcycle_engine"
+    ]
+  },
+  "vehicle.bicycle_chain": {
+    "sounds": [
+      "noellesroles:vehicle/bicycle_chain"
+    ]
+  },
+  "vehicle.bike_bell": {
+    "sounds": [
+      "noellesroles:vehicle/bike_bell"
+    ]
+  },
+  "vehicle.boat_horn": {
+    "sounds": [
+      "noellesroles:vehicle/boat_horn"
+    ]
+  },
+  "vehicle.launcher": {
+    "sounds": [
+      "noellesroles:vehicle/launcher"
+    ]
+  },
+  "vehicle.gunship_cannon": {
+    "sounds": [
+      "noellesroles:vehicle/gunship_cannon"
+    ]
   }
 }
