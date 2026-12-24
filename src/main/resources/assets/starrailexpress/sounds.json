@@ -29,6 +29,11 @@
 		],
 		"subtitle": "subtitles.block.space_button.toggle"
 	},
+	"block.button.toggle_no_power": {
+		"sounds": [
+			"wathe:block/toggle_no_power"
+		]
+	},
 	"block.door.toggle": {
 		"sounds": [
 			"wathe:block/toggle_door"
@@ -132,19 +137,19 @@
 	},
 	"item.sniper_rifle.reload": {
 		"sounds": [
-			"wathe:item/derringer/reload"
+			"wathe:item/derringer_reload"
 		],
 		"subtitle": "subtitles.item.sniper_rifle.reload"
 	},
 	"item.scope.attach": {
 		"sounds": [
-			"starrailexpress:item/scope_attach"
+			"minecraft:item/spyglass/use"
 		],
 		"subtitle": "subtitles.item.scope.attach"
 	},
 	"item.scope.detach": {
 		"sounds": [
-			"wathe:item/scope_detach"
+			"minecraft:item/spyglass/stop"
 		],
 		"subtitle": "subtitles.item.scope.detach"
 	},
